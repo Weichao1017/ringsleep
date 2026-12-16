@@ -1,0 +1,514 @@
+{
+ "test": {
+  "people": 16,
+  "nights": 89,
+  "kappa": [
+   0.426,
+   0.357,
+   0.491
+  ],
+  "wake_found": [
+   0.43,
+   0.355,
+   0.503
+  ],
+  "sleep_found": [
+   0.965,
+   0.954,
+   0.974
+  ],
+  "tst_error": [
+   18.098,
+   9.801,
+   27.515
+  ],
+  "tst_abs_error": [
+   23.893,
+   17.383,
+   32.007
+  ],
+  "onset_abs_error": [
+   22.392,
+   12.814,
+   33.067
+  ],
+  "awakening_abs_error": [
+   5.785,
+   2.548,
+   10.278
+  ],
+  "deep_kappa": [
+   0.502,
+   0.45,
+   0.548
+  ]
+ },
+ "test_minus_cole_kripke": {
+  "people": 16,
+  "nights": 89,
+  "kappa": [
+   0.06,
+   0.007,
+   0.113
+  ],
+  "tst_abs_error": [
+   -3.444,
+   -11.461,
+   4.598
+  ]
+ },
+ "baselines": {
+  "walch": {
+   "cole_kripke": {
+    "people": 31,
+    "nights": 31,
+    "kappa": [
+     0.342,
+     0.276,
+     0.406
+    ],
+    "wake_found": [
+     0.325,
+     0.254,
+     0.404
+    ],
+    "sleep_found": [
+     0.969,
+     0.945,
+     0.988
+    ],
+    "tst_error": [
+     17.194,
+     7.531,
+     26.679
+    ],
+    "tst_abs_error": [
+     25.548,
+     19.08,
+     32.356
+    ],
+    "onset_abs_error": [
+     10.452,
+     7.323,
+     14.097
+    ],
+    "awakening_abs_error": [
+     5.677,
+     1.354,
+     11.5
+    ],
+    "deep_kappa": [
+     -0.0,
+     -0.0,
+     0.0
+    ]
+   },
+   "all_sleep": {
+    "people": 31,
+    "nights": 31,
+    "kappa": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "wake_found": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sleep_found": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "tst_error": [
+     39.177,
+     31.806,
+     46.679
+    ],
+    "tst_abs_error": [
+     39.177,
+     31.806,
+     46.679
+    ],
+    "onset_abs_error": [
+     12.984,
+     10.161,
+     16.307
+    ],
+    "awakening_abs_error": [
+     5.742,
+     1.403,
+     11.581
+    ],
+    "deep_kappa": [
+     0.0,
+     -0.0,
+     0.0
+    ]
+   }
+  },
+  "walch_covered": {
+   "cole_kripke": {
+    "people": 30,
+    "nights": 30,
+    "kappa": [
+     0.352,
+     0.29,
+     0.413
+    ],
+    "wake_found": [
+     0.335,
+     0.267,
+     0.411
+    ],
+    "sleep_found": [
+     0.968,
+     0.944,
+     0.988
+    ],
+    "tst_error": [
+     14.45,
+     5.75,
+     22.334
+    ],
+    "tst_abs_error": [
+     23.083,
+     18.049,
+     28.034
+    ],
+    "onset_abs_error": [
+     10.283,
+     7.133,
+     14.001
+    ],
+    "awakening_abs_error": [
+     3.2,
+     0.866,
+     6.267
+    ],
+    "deep_kappa": [
+     -0.0,
+     -0.0,
+     0.0
+    ]
+   },
+   "all_sleep": {
+    "people": 30,
+    "nights": 30,
+    "kappa": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "wake_found": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sleep_found": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "tst_error": [
+     37.067,
+     30.149,
+     44.184
+    ],
+    "tst_abs_error": [
+     37.067,
+     30.149,
+     44.184
+    ],
+    "onset_abs_error": [
+     12.833,
+     10.017,
+     16.217
+    ],
+    "awakening_abs_error": [
+     3.267,
+     0.933,
+     6.3
+    ],
+    "deep_kappa": [
+     0.0,
+     -0.0,
+     0.0
+    ]
+   }
+  },
+  "bidsleep_train": {
+   "cole_kripke": {
+    "people": 31,
+    "nights": 150,
+    "kappa": [
+     0.351,
+     0.31,
+     0.392
+    ],
+    "wake_found": [
+     0.358,
+     0.309,
+     0.411
+    ],
+    "sleep_found": [
+     0.968,
+     0.958,
+     0.977
+    ],
+    "tst_error": [
+     18.604,
+     10.822,
+     26.363
+    ],
+    "tst_abs_error": [
+     25.797,
+     20.658,
+     31.577
+    ],
+    "onset_abs_error": [
+     16.753,
+     12.197,
+     21.945
+    ],
+    "awakening_abs_error": [
+     2.915,
+     1.866,
+     4.136
+    ],
+    "deep_kappa": [
+     0.0,
+     -0.0,
+     0.0
+    ]
+   },
+   "all_sleep": {
+    "people": 31,
+    "nights": 150,
+    "kappa": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "wake_found": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sleep_found": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "tst_error": [
+     44.607,
+     38.089,
+     51.466
+    ],
+    "tst_abs_error": [
+     44.607,
+     38.089,
+     51.466
+    ],
+    "onset_abs_error": [
+     21.703,
+     17.55,
+     26.279
+    ],
+    "awakening_abs_error": [
+     2.882,
+     1.794,
+     4.211
+    ],
+    "deep_kappa": [
+     0.0,
+     -0.0,
+     0.0
+    ]
+   }
+  },
+  "bidsleep_test": {
+   "cole_kripke": {
+    "people": 16,
+    "nights": 89,
+    "kappa": [
+     0.366,
+     0.298,
+     0.432
+    ],
+    "wake_found": [
+     0.377,
+     0.3,
+     0.454
+    ],
+    "sleep_found": [
+     0.962,
+     0.943,
+     0.977
+    ],
+    "tst_error": [
+     19.234,
+     5.888,
+     33.323
+    ],
+    "tst_abs_error": [
+     27.336,
+     17.761,
+     38.744
+    ],
+    "onset_abs_error": [
+     27.521,
+     16.435,
+     39.956
+    ],
+    "awakening_abs_error": [
+     2.724,
+     1.504,
+     4.27
+    ],
+    "deep_kappa": [
+     -0.0,
+     -0.0,
+     0.0
+    ]
+   },
+   "all_sleep": {
+    "people": 16,
+    "nights": 89,
+    "kappa": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "wake_found": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "sleep_found": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "tst_error": [
+     50.949,
+     38.872,
+     64.523
+    ],
+    "tst_abs_error": [
+     50.949,
+     38.872,
+     64.523
+    ],
+    "onset_abs_error": [
+     32.028,
+     22.025,
+     43.408
+    ],
+    "awakening_abs_error": [
+     2.54,
+     1.266,
+     4.122
+    ],
+    "deep_kappa": [
+     0.0,
+     -0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "cole_kripke_scale": 0.145,
+ "stress_on_training_people": {
+  "as_is": {
+   "walch": {
+    "kappa": 0.382,
+    "tst_error": -13.032,
+    "tst_abs_error": 28.903,
+    "wake_found": 0.512
+   },
+   "bidsleep": {
+    "kappa": 0.399,
+    "tst_error": 12.534,
+    "tst_abs_error": 27.341,
+    "wake_found": 0.423
+   }
+  },
+  "activity_x0.3_rounded": {
+   "walch": {
+    "kappa": 0.356,
+    "tst_error": -6.065,
+    "tst_abs_error": 32.968,
+    "wake_found": 0.446
+   },
+   "bidsleep": {
+    "kappa": 0.388,
+    "tst_error": 15.245,
+    "tst_abs_error": 28.121,
+    "wake_found": 0.394
+   }
+  },
+  "activity_x5": {
+   "walch": {
+    "kappa": 0.382,
+    "tst_error": -13.032,
+    "tst_abs_error": 28.903,
+    "wake_found": 0.512
+   },
+   "bidsleep": {
+    "kappa": 0.399,
+    "tst_error": 12.534,
+    "tst_abs_error": 27.341,
+    "wake_found": 0.423
+   }
+  },
+  "zero_when_still": {
+   "walch": {
+    "kappa": 0.385,
+    "tst_error": -8.177,
+    "tst_abs_error": 30.468,
+    "wake_found": 0.475
+   },
+   "bidsleep": {
+    "kappa": 0.389,
+    "tst_error": 15.975,
+    "tst_abs_error": 28.722,
+    "wake_found": 0.395
+   }
+  },
+  "hr_every_10_min": {
+   "walch": {
+    "kappa": 0.386,
+    "tst_error": -11.452,
+    "tst_abs_error": 30.0,
+    "wake_found": 0.497
+   },
+   "bidsleep": {
+    "kappa": 0.399,
+    "tst_error": 13.165,
+    "tst_abs_error": 27.68,
+    "wake_found": 0.421
+   }
+  },
+  "no_hr": {
+   "walch": {
+    "kappa": 0.218,
+    "tst_error": 11.306,
+    "tst_abs_error": 35.79,
+    "wake_found": 0.22
+   },
+   "bidsleep": {
+    "kappa": 0.176,
+    "tst_error": 30.866,
+    "tst_abs_error": 38.946,
+    "wake_found": 0.152
+   }
+  }
+ },
+ "one_hour_gap_change_in_total_sleep": {
+  "filled": 1.6,
+  "not_filled": -66.3,
+  "filled_mean_abs": 4.8
+ }
+}

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ringsleep"
+version = "0.1.0"
+description = "Sleep estimation from one activity count per minute and sparse heart rate, as cheap smart rings give it"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+bench = ["numpy", "pandas", "scipy", "scikit-learn"]
+
+[project.scripts]
+ringsleep = "ringsleep.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ringsleep = ["model.json"]
