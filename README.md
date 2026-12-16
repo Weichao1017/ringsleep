@@ -6,6 +6,8 @@ Cheap smart rings give very little data: one activity count per minute and a hea
 
 **On public data:** on 89 nights from 16 people it was never fitted on, total sleep is off by 24 minutes a night on average against an EEG headband (kappa 0.43). On 31 nights in a sleep lab it is off by 30 minutes against polysomnography (kappa 0.37, each person scored by a model that had not seen them). [Full table](#how-good-is-it), [datasets](#which-data-we-used), [how to rerun it](#check-the-numbers-yourself).
 
+**Use it for** when you fell asleep, when you woke up and how long you slept, from a ring that records only movement and occasional heart rate. From that little data, its sleep/wake agreement falls in the range published for big-brand trackers ([comparison](#next-to-commercial-trackers)).
+
 It is plain Python with no dependencies. It runs on your own computer and sends nothing anywhere.
 
 ```bash
@@ -66,6 +68,21 @@ Tested on public recordings from an Apple Watch, reduced to what a ring would gi
 "Awake time it finds" is the share of truly awake time inside the recording that is marked awake. On the 89 nights, sleep onset is off by 22 min on average and final awakening by 6 min. The asleep/awake and deep sleep cut-offs were chosen on the fitting people's held-out predictions, so the two lab rows may be slightly optimistic; the 89-night row is not affected.
 
 For scale, on the same 89 nights the classic Cole-Kripke formula from 1992, which uses movement only, is off by 27 min with kappa 0.37. Our kappa is slightly better (+0.06, 0.01 to 0.11). For total sleep the difference is too small to call. Assuming you slept the whole time is off by 51 min.
+
+### Next to commercial trackers
+
+Agreement with lab polysomnography on asleep versus awake (kappa, higher is better):
+
+| | Kappa |
+|---|---|
+| Oura Ring Gen 2 | 0.51 |
+| WHOOP 3.0 | 0.44 |
+| Polar Vantage V | 0.44 |
+| **ringsleep, 31 lab nights** | **0.37** |
+| Garmin Forerunner 245 | 0.35 |
+| Apple Watch S6 | 0.30 |
+
+The commercial figures are from [Miller et al. 2022](https://doi.org/10.3390/s22166317) (53 adults, one lab night), which judged all its devices valid for the timing and duration of sleep. Ours come from other people and other nights, recorded on an Apple Watch and reduced to ring-like data, so this shows the range, not a head-to-head ranking.
 
 **What it gets wrong**
 

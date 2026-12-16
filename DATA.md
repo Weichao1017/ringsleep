@@ -13,4 +13,5 @@ Methods:
 - Altini, M., & Kinnunen, H. (2021). Sensors, 21(13), 4302: heart rate on the night's own scale.
 - van Hees, V. T., et al. (2018). Scientific Reports, 8, 12975: joining rest blocks and keeping the longest.
 - Otsu, N. (1979). IEEE Transactions on Systems, Man, and Cybernetics, 9(1), 62-66: the low/high split.
+- Miller, D. J., Sargent, C., & Roach, G. D. (2022). Sensors, 22(16), 6317: the commercial tracker figures.
 - Cole, R. J., et al. (1992). Sleep, 15(5), 461-469: the baseline.
