@@ -4,9 +4,16 @@
 
 Cheap smart rings give very little data: one activity count per minute and a heart-rate reading every five minutes or so. This is a small sleep estimator that works on exactly that, with the test scores and the code that produced them.
 
-**On public data:** on 89 nights from 16 people it was never fitted on, total sleep is off by 24 minutes a night on average against an EEG headband (kappa 0.43). On 31 nights in a sleep lab it is off by 30 minutes against polysomnography (kappa 0.37, each person scored by a model that had not seen them). [Full table](#how-good-is-it), [datasets](#which-data-we-used), [how to rerun it](#check-the-numbers-yourself).
+**Accuracy, on public datasets**
 
-**Use it for** when you fell asleep, when you woke up and how long you slept, from a ring that records only movement and occasional heart rate. From that little data, its sleep/wake agreement falls in the range published for big-brand trackers ([comparison](#next-to-commercial-trackers)).
+| Dataset | Compared with | Total sleep is off by | Kappa |
+|---|---|---|---|
+| BIDSleep, 16 people and 89 nights never used for fitting | EEG headband | 24 min a night | 0.43 |
+| Walch 2019, 31 people and 31 nights, each scored by a model that had not seen them | Sleep lab (polysomnography) | 30 min a night | 0.37 |
+
+These are the accuracy figures for the algorithm: Apple Watch recordings reduced to the data a cheap ring gives. A comparison on real rings has not been done yet. [Full table](#how-good-is-it), [datasets](#which-data-we-used), [how to rerun it](#check-the-numbers-yourself).
+
+**Use it for** when you fell asleep, when you woke up and how long you slept, from one movement count a minute and occasional heart rate. From that little data, its sleep/wake agreement falls in the range published for big-brand trackers ([comparison](#next-to-commercial-trackers)).
 
 It is plain Python with no dependencies. It runs on your own computer and sends nothing anywhere.
 
