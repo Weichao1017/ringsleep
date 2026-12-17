@@ -67,7 +67,7 @@ Tested on public recordings from an Apple Watch, reduced to what a ring would gi
 
 Kappa is agreement beyond chance: 1 is perfect, 0 is guessing. "Awake time it finds" is the share of truly awake time inside the recording that is marked awake. On the 89 nights, sleep onset is off by 22 min on average and final awakening by 6 min. The asleep/awake and deep sleep cut-offs were chosen on the fitting people's held-out predictions, so the two lab rows may be slightly optimistic; the 89-night row is not affected.
 
-For scale, on the same 89 nights the classic Cole-Kripke formula from 1992, which uses movement only, is off by 27 min with kappa 0.37. Our kappa is slightly better (+0.06, 0.01 to 0.11). For total sleep the difference is too small to call. On the 31 lab nights the two are close as well: kappa 0.37 against 0.34, total sleep off by 30 min against 26. Assuming you slept the whole time is off by 51 min.
+For scale, on the same 89 nights the classic Cole-Kripke formula from 1992, which uses movement only, is off by 27 min with kappa 0.37. Our kappa is slightly better (+0.06, 0.01 to 0.11). For total sleep the difference is too small to call. On the 31 lab nights the two are close as well: kappa 0.37 against 0.34, total sleep off by 30 min against 26. Assuming you slept the whole time is off by 51 min on the 89 nights.
 
 ### Next to commercial trackers
 
