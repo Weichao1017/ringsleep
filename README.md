@@ -65,9 +65,9 @@ Tested on public recordings from an Apple Watch, reduced to what a ring would gi
 | 31 people in a sleep lab, each scored by a model that had not seen them | 30 min (15 to 51) | 0.37 (0.29 to 0.45) | 51% | 0.39 |
 | The same lab nights, without one that had almost no activity data | 20 min (14 to 28) | 0.39 (0.31 to 0.46) | 50% | 0.40 |
 
-"Awake time it finds" is the share of truly awake time inside the recording that is marked awake. On the 89 nights, sleep onset is off by 22 min on average and final awakening by 6 min. The asleep/awake and deep sleep cut-offs were chosen on the fitting people's held-out predictions, so the two lab rows may be slightly optimistic; the 89-night row is not affected.
+Kappa is agreement beyond chance: 1 is perfect, 0 is guessing. "Awake time it finds" is the share of truly awake time inside the recording that is marked awake. On the 89 nights, sleep onset is off by 22 min on average and final awakening by 6 min. The asleep/awake and deep sleep cut-offs were chosen on the fitting people's held-out predictions, so the two lab rows may be slightly optimistic; the 89-night row is not affected.
 
-For scale, on the same 89 nights the classic Cole-Kripke formula from 1992, which uses movement only, is off by 27 min with kappa 0.37. Our kappa is slightly better (+0.06, 0.01 to 0.11). For total sleep the difference is too small to call. Assuming you slept the whole time is off by 51 min.
+For scale, on the same 89 nights the classic Cole-Kripke formula from 1992, which uses movement only, is off by 27 min with kappa 0.37. Our kappa is slightly better (+0.06, 0.01 to 0.11). For total sleep the difference is too small to call. On the 31 lab nights the two are close as well: kappa 0.37 against 0.34, total sleep off by 30 min against 26. Assuming you slept the whole time is off by 51 min.
 
 ### Next to commercial trackers
 
@@ -82,7 +82,7 @@ Agreement with lab polysomnography on asleep versus awake (kappa, higher is bett
 | Garmin Forerunner 245 | 0.35 |
 | Apple Watch S6 | 0.30 |
 
-The commercial figures are from [Miller et al. 2022](https://doi.org/10.3390/s22166317) (53 adults, one lab night), which judged all its devices valid for the timing and duration of sleep. Ours come from other people and other nights, recorded on an Apple Watch and reduced to ring-like data, so this shows the range, not a head-to-head ranking.
+The commercial figures are from [Miller et al. 2022](https://doi.org/10.3390/s22166317) (53 adults, one lab night), which judged all its devices valid for the timing and duration of sleep. Both compare every 30 seconds of time in bed with the lab. Two differences: ours are other people and other nights, recorded on an Apple Watch and reduced to ring-like data; and ringsleep was told when time in bed started and ended, while most of those devices found the sleep period themselves. So this shows the range, not a head-to-head ranking.
 
 **What it gets wrong**
 
